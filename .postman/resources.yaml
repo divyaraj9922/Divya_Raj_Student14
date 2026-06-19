@@ -1,7 +1,16 @@
-# Use this workspace to collaborate
 workspace:
   id: 2f0ecb8f-5a79-4443-b037-3923fb829420
-
 localResources:
   specs:
     - ../contract/index.yaml
+  collections:
+    - ../postman/collections/UserAPI - Integration Test Suite
+  environments:
+    - ../postman/environments/Local.environment.yaml
+    - ../postman/environments/Production.environment.yaml
+cloudResources:
+  collections:
+    ../postman/collections/UserAPI - Integration Test Suite: 55929723-3d1eca16-8956-489d-9648-5af416917cc9
+  environments:
+    ../postman/environments/Local.environment.yaml: 55929723-9afced5b-19e2-4ebb-ba6e-af02845672da
+    ../postman/environments/Production.environment.yaml: 55929723-2a971fa2-0f85-4ef6-9697-e80d67452b4c
