@@ -1,0 +1,35 @@
+$kind: http-request
+url: "{{baseUrl}}/v1/users/login"
+method: POST
+description: |-
+  Authenticates an existing user. Provide a valid `username` and `password`. On success, returns the user's `id`, `username`, and a JWT `token` valid for 1 hour.
+
+  **Authentication:** Requires a valid `X-API-Key` header.
+
+  **Notes:**
+  - Returns `401 Unauthorized` if the username does not exist or the password is incorrect.
+headers:
+  Content-Type: application/json
+  Accept: application/json
+  'X-API-Key': '{{apiKey}}'
+body:
+  type: json
+  content: |-
+    {
+      "username": "string",
+      "password": "string"
+    }
+  $type: |-
+    {
+      "type": "object",
+      "properties": {
+        "username": {
+          "type": "string"
+        },
+        "password": {
+          "type": "string"
+        }
+      }
+    }
+examples: ./.resources/Log in a user.resources/examples
+order: 1000
