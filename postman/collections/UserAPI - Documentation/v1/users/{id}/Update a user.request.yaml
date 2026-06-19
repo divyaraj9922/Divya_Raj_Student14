@@ -1,0 +1,51 @@
+$kind: http-request
+url: "{{baseUrl}}/v1/users/:id"
+method: PUT
+description: |-
+  Updates the `username` and `password` for an existing user identified by their numeric `id`. Both fields are required.
+
+  **Authentication:** Requires a valid `X-API-Key` header.
+
+  **Notes:**
+  - The new password is securely hashed before being stored.
+  - Returns a success message on update.
+headers:
+  Content-Type: application/json
+  Accept: application/json
+  'X-API-Key': '{{apiKey}}'
+pathVariables:
+  - key: id
+    value: "6582"
+    $type: |-
+      {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "value"
+        ]
+      }
+body:
+  type: json
+  content: |-
+    {
+      "username": "string",
+      "password": "string"
+    }
+  $type: |-
+    {
+      "type": "object",
+      "properties": {
+        "username": {
+          "type": "string"
+        },
+        "password": {
+          "type": "string"
+        }
+      }
+    }
+examples: ./.resources/Update a user.resources/examples
+order: 2000
