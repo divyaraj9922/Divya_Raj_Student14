@@ -1,0 +1,12 @@
+$kind: collection
+description: this is my userAPI description
+variables:
+  baseUrl: /
+auth:
+  - id: d1527fba-413e-4edc-9a2a-6065a24fdb7f
+    type: apikey
+    name: apikey auth
+    credentials:
+      key: X-API-Key
+      value: "{{apiKey}}"
+      in: header
