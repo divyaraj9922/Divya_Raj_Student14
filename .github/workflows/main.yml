@@ -14,4 +14,4 @@ jobs:
         run: postman login --with-api-key ${{ secrets.POSTMAN_API_KEY }}
       - name: Run API tests
         run: |
-          postman collection run "EBA3fBaFe31FF92b6DAC891d" -e "f5855101-7b03-48cd-b89d-b4e8413add67" --report-events
+          postman collection run "55929723-3d1eca16-8956-489d-9648-5af416917cc9" -e "55929723-2a971fa2-0f85-4ef6-9697-e80d67452b4c" --report-events
