@@ -1,7 +1,7 @@
 name: Local
 values:
   - key: baseUrl
-    value: ''
+    value: 'https://localhost:3000'
   - key: apiKey
-    value: ''
+    value: '1234'
 color: 0
